@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Lazy Intern — n8n automation for freelancers</title>
+<meta name="description" content="Bolt, a lazy robot intern, shows freelancers and solopreneurs how to automate the boring parts of their work with n8n. Free templates included.">
+<meta property="og:title" content="The Lazy Intern — n8n automation for freelancers">
+<meta property="og:description" content="Automate the boring parts of freelance work with n8n. Free templates, plain-English tutorials.">
+<link rel="icon" href="https://github.com/Thelazyintern.png">
+<style>
+:root{--bg:#18191b;--panel:#202226;--line:#2c2f34;--lime:#a3e635;--yellow:#e2f92f;--text:#f2f2f2;--muted:#a7abb2}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Poppins,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--text);line-height:1.6;
+ background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);background-size:56px 56px;background-attachment:fixed}
+a{color:inherit}
+.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+nav{display:flex;justify-content:space-between;align-items:center;padding:22px 0}
+.logo{font-weight:800;letter-spacing:.04em;color:var(--lime);text-decoration:none;font-size:18px}
+nav .links a{margin-left:22px;color:var(--muted);text-decoration:none;font-size:15px}
+nav .links a:hover{color:var(--text)}
+.hero{display:grid;grid-template-columns:1.3fr .7fr;gap:40px;align-items:center;padding:56px 0 72px}
+.pill{display:inline-block;background:var(--lime);color:var(--bg);font-weight:700;font-size:13px;padding:6px 14px;border-radius:999px;letter-spacing:.03em}
+h1{font-size:clamp(36px,5.4vw,60px);line-height:1.08;margin:18px 0 18px;font-weight:800}
+h1 em{font-style:normal;color:var(--yellow)}
+.lead{color:var(--muted);font-size:18px;max-width:560px}
+.cta{display:flex;flex-wrap:wrap;gap:14px;margin-top:30px}
+.btn{display:inline-block;padding:14px 22px;border-radius:12px;font-weight:700;text-decoration:none;font-size:16px}
+.btn.main{background:var(--lime);color:var(--bg)}
+.btn.ghost{border:1.5px solid var(--line);background:rgba(255,255,255,.02)}
+.btn:hover{transform:translateY(-1px)}
+.bolt{justify-self:center;filter:drop-shadow(0 0 60px rgba(163,230,53,.25))}
+.bolt img{width:min(300px,70vw);height:auto;display:block}
+section{padding:56px 0}
+h2{font-size:30px;margin-bottom:8px}
+.sub{color:var(--muted);margin-bottom:28px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:22px}
+.card .num{color:var(--lime);font-weight:800;font-size:13px;letter-spacing:.05em}
+.card h3{font-size:18px;margin:6px 0 6px}
+.card p{color:var(--muted);font-size:15px}
+.vault{background:var(--panel);border:1.5px solid var(--lime);border-radius:20px;padding:34px;display:flex;flex-wrap:wrap;gap:24px;justify-content:space-between;align-items:center}
+.vault p{color:var(--muted);max-width:560px}
+.steps{counter-reset:s;list-style:none}
+.steps li{counter-increment:s;padding-left:44px;position:relative;margin-bottom:14px;color:var(--muted)}
+.steps li strong{color:var(--text)}
+.steps li:before{content:counter(s);position:absolute;left:0;top:0;width:30px;height:30px;border-radius:50%;background:var(--lime);color:var(--bg);font-weight:800;display:flex;align-items:center;justify-content:center;font-size:14px}
+footer{border-top:1px solid var(--line);padding:28px 0 40px;color:var(--muted);font-size:14px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
+@media(max-width:760px){.hero{grid-template-columns:1fr;padding-top:24px}.bolt{order:-1}nav .links a{margin-left:14px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<nav>
+  <a class="logo" href="/">THE LAZY INTERN</a>
+  <div class="links">
+    <a href="#templates">Templates</a>
+    <a href="https://www.youtube.com/results?search_query=The+Lazy+Intern+n8n">YouTube</a>
+    <a href="mailto:hello@thelazyintern.com">Contact</a>
+  </div>
+</nav>
+
+<header class="hero">
+  <div>
+    <span class="pill">n8n AUTOMATION FOR FREELANCERS</span>
+    <h1>I automate the boring parts of freelance work, <em>so you can nap.</em></h1>
+    <p class="lead">I'm Bolt, the laziest intern on the internet. Every week I build a real n8n workflow on camera: invoice reminders, client onboarding, inbox triage, AI assistants. Then I give you the template for free.</p>
+    <div class="cta">
+      <a class="btn main" href="https://github.com/Thelazyintern/n8n-templates">Get the free templates</a>
+      <a class="btn ghost" href="https://www.youtube.com/results?search_query=The+Lazy+Intern+n8n">Watch on YouTube</a>
+    </div>
+  </div>
+  <div class="bolt"><img src="https://github.com/Thelazyintern.png?size=460" alt="Bolt, the lazy robot intern" width="300" height="300" style="border-radius:24px"></div>
+</header>
+
+<section id="templates">
+  <h2>Free n8n templates</h2>
+  <p class="sub">Every workflow from the channel. Built and tested in n8n, ready to import, no credentials inside.</p>
+  <div class="grid">
+    <div class="card"><div class="num">01</div><h3>Invoice autopilot</h3><p>Finds late invoices every morning and sends a reminder, friendly first, firmer later.</p></div>
+    <div class="card"><div class="num">02</div><h3>Client onboarding</h3><p>A new client fills one form: folder, CRM row and welcome email, done in ten seconds.</p></div>
+    <div class="card"><div class="num">03</div><h3>Inbox triage</h3><p>AI sorts your email, drafts client replies and only pings you when it's urgent.</p></div>
+    <div class="card"><div class="num">04</div><h3>Error alert</h3><p>Pings you the moment any workflow fails, with a link to fix it.</p></div>
+    <div class="card"><div class="num">05</div><h3>Morning brief</h3><p>Three news stories that matter to you, summarized by AI, on your phone at 8 a.m.</p></div>
+    <div class="card"><div class="num">06</div><h3>Content machine</h3><p>One article becomes three LinkedIn posts in your voice, approved from your phone.</p></div>
+    <div class="card"><div class="num">07</div><h3>AI client assistant</h3><p>A chat page where an AI agent answers clients from your own sheet, and alerts you when someone wants a call.</p></div>
+  </div>
+</section>
+
+<section>
+  <div class="vault">
+    <div>
+      <h2>The Template Vault</h2>
+      <p>All the workflows live in one public GitHub repository. Open a folder, copy the workflow, paste it into n8n, connect your own accounts. Each folder has a short README with the two or three settings to change.</p>
+    </div>
+    <a class="btn main" href="https://github.com/Thelazyintern/n8n-templates">Open the Vault</a>
+  </div>
+</section>
+
+<section>
+  <div class="vault">
+    <div>
+      <h2>Run n8n on your own server</h2>
+      <p>Most templates run fine on n8n Cloud. If you'd rather have unlimited executions for a few dollars a month, self-host it: Hostinger offers a VPS with n8n preinstalled.</p>
+      <p style="font-size:13px;margin-top:10px">Affiliate link: if you buy through it, you get a discount and I may earn a commission, at no extra cost to you.</p>
+    </div>
+    <a class="btn main" href="https://www.hostinger.com/self-hosted-n8n?REFERRALCODE=GLWLEPROMGIE" rel="sponsored noopener">Self-host n8n on Hostinger</a>
+  </div>
+</section>
+
+<section>
+  <h2>How it works</h2>
+  <p class="sub">No coding background needed. If you can fill a spreadsheet, you can do this.</p>
+  <ol class="steps">
+    <li><strong>Watch the video.</strong> Each tutorial builds one workflow step by step, in plain English, in under 10 minutes.</li>
+    <li><strong>Grab the template.</strong> Import it into n8n Cloud or your own self-hosted n8n.</li>
+    <li><strong>Connect your accounts.</strong> Gmail, Google Sheets, Telegram, OpenAI: your keys stay in your n8n, never in the file.</li>
+    <li><strong>Go take a nap.</strong> The workflow does the boring part from now on.</li>
+  </ol>
+</section>
+
+<footer>
+  <span>© 2026 The Lazy Intern · <a href="mailto:hello@thelazyintern.com">hello@thelazyintern.com</a></span>
+  <span>Bolt is an AI character. Every workflow is built and tested by a human.</span>
+</footer>
+</div>
+</body>
+</html>
